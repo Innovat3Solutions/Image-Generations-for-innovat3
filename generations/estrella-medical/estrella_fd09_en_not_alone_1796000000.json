@@ -1,0 +1,21 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai",
+  "prompt_note": "FD9-EN You don't have to do it alone (nurse + patient, real Kendall bg)",
+  "language": "en",
+  "prompt": "FD compliant flight per campaign/META_COMPLIANCE_BRIEF.md: consultation-first, no drug/brand/peptide references, star icon eyebrow (no pill icon), no before/after, qualification-honest, Rx + results-vary disclaimer. Full prompts in fal.ai request history.",
+  "refs": [
+    "../refs/estrella_logo.png",
+    "refs/location_kendall_13980.webp",
+    "refs/location_tower_salud_brilla.webp",
+    "refs/team_doctors.webp"
+  ],
+  "params": {
+    "aspect": "9:16",
+    "resolution": "2K",
+    "output_format": "png"
+  },
+  "cost_usd": 0.08,
+  "project": "estrella-medical",
+  "created": "2026-11-30"
+}

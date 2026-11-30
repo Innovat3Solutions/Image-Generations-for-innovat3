@@ -59,3 +59,9 @@ Also note: FDA signaled (Feb 2026) intent to **restrict GLP-1 API supply for com
 - Secondary (agency) summaries: [inBeat](https://inbeat.agency/blog/glp-1-weight-loss-ad-rules-by-platform), [Patientfy LegitScript guide](https://patientfy.ai/blog/legitscript-certification-guide)
 
 *This brief is marketing-ops guidance, not legal advice — have healthcare counsel confirm before launch.*
+
+---
+
+## FD — Compliant flight built to this brief (Nov 30, 2026)
+
+Twelve ads (6 EN / 6 ES, distinct angles) engineered against every rule above: consultation-first and qualification-honest messaging ("Start with a conversation / Not a commitment", "Do you qualify? Let's find out"), zero drug/brand/peptide references, star icon in the program eyebrow (pill icon retired), no before/after or negative framing, real team photo and real buildings for authenticity, $199 transparent-pricing ads, "You don't have to do it alone" support angle, "A real clinic. Right here in Miami." differentiation, and the Rx/results-vary + money-back disclaimers on every canvas. Files: estrella_fd01–fd12. Reminder: the LegitScript + Meta written-permission path in §4 still gates scaled spend; 18+/US targeting applies regardless.
