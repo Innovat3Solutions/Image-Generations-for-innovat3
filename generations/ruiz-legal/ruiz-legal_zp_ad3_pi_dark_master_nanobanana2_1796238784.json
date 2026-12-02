@@ -1,0 +1,12 @@
+{
+  "concept": "Direct-mail 3x4 full-slot tile, option A: dark personal-brand editorial (client-preferred direction), QR-scan CTA",
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai (MCP)",
+  "prompt": "Matte black editorial: kickers ACCIDENTS/CLAIMS/SETTLEMENTS, duotone face texture, attorney cutout right, headline 'THE FIRST OFFER IS NEVER THEIR BEST OFFER.' with FIRST OFFER in gold, 3 chips, gold pill 'Scan the QR code - Free case review', footer logo + costs disclaimer + ruizlegal.law + Advertisement. No QR graphic (card carries central QR), no em dashes.",
+  "refs": ["refs/santino_ruiz_hero.png", "refs/ruiz_legal_logo_light.png"],
+  "params": {"aspect_ratio": "3:4", "resolution": "4K"},
+  "post": "Three passes: v1 leaked layering instruction into art; v2 leaked 'CTA' into button; final edit pass set QR-scan CTA. Footer verified inside 0.2in safe area. 1800x2400 print PNG derived from master.",
+  "cost_usd": 0.51,
+  "project": "ruiz-legal",
+  "created": "2026-12-02"
+}

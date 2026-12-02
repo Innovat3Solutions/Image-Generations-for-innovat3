@@ -89,6 +89,20 @@ playful `alt_` set as the serious organic-content direction. No em dashes anywhe
 | `pb_c7_one_signature` | 7 | One signature can end your case. Make it the right one. |
 | `pb_c8_24_7` | 8 | Accidents do not wait for business hours. Neither do we. (ghost 24) |
 
+## Round 6 — Direct-mail 3x4 full-slot tiles (`zp_ad3_pi_` prefix, Dec 2026)
+
+Shared-postcard tile, 3in x 4in slot, per master spec: square corners, 0.2in safe area
+(verified), no QR graphic in the tile (the card carries one central QR, so the CTA is
+"Scan the QR code"), exact spelling verified including ruizlegal.law, Advertisement tag,
+costs disclaimer, no em dashes. Masters are 3584x4800; print deliverables exactly 1800x2400.
+An earlier estate-planning version of this tile was built from template copy with the wrong
+practice areas and a placeholder phone number; it was removed from the repo.
+
+| File (prefix) | Option | Direction |
+|---|---|---|
+| `zp_ad3_pi_dark` | A | Dark personal-brand editorial (client-preferred social direction), gold QR CTA pill. |
+| `zp_ad3_pi_gold` | B | Gold color-block v2b system, black "Don't sign yet. Scan the QR code." pill. |
+
 ## Model comparison verdict (round 1)
 
 1. **Nano Banana 2 (Google, via fal.ai)** — best all-rounder: only model that held Santino's exact likeness, rendered clean long-form typography, and placed the logo correctly (mostly). Use for face composites and text-heavy layouts. ~$0.08/img at 2K.

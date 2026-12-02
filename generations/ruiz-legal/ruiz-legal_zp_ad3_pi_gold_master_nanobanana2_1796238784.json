@@ -1,0 +1,12 @@
+{
+  "concept": "Direct-mail 3x4 full-slot tile, option B: gold color-block v2b system, QR-scan CTA",
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai (MCP)",
+  "prompt": "Paper texture + gold band, ghost OFFER type, full-body attorney cutout with sticker outline, eyebrow chip PERSONAL INJURY / INSURANCE CLAIMS, headline with gold FIRST OFFER highlight, 3 chips, black pill 'Don't sign yet. Scan the QR code.', footer logo + costs disclaimer + ruizlegal.law + Advertisement. No QR graphic, no em dashes.",
+  "refs": ["refs/santino_ruiz_hero.png", "refs/ruiz_legal_logo_dark.png"],
+  "params": {"aspect_ratio": "3:4", "resolution": "4K"},
+  "post": "v1 had ruiziegal.law typo (fatal for print), re-run; QR CTA edit pass; footer band shifted up 60px via ImageMagick to clear the 0.2in safe area. 1800x2400 print PNG derived from master.",
+  "cost_usd": 0.51,
+  "project": "ruiz-legal",
+  "created": "2026-12-02"
+}
