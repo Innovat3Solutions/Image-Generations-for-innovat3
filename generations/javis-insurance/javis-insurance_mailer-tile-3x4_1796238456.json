@@ -1,0 +1,17 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai",
+  "prompt": "ZipPilot master-spec 3x4 mailer tile (AD 6): type-led white layout, navy #0A1E3C / red #C62828; kicker PROTECT WHAT MATTERS MOST; hero FREE POLICY REVIEW; + bundle quote; chips AUTO HOME COMMERCIAL HEALTH; Hablamos Espanol; contact bar (305) 555-0183 - javisinsurance.com; real logo top center; no QR, no borders, full bleed; safe area kept.",
+  "refs": [
+    "generations/refs/javis-logo.png"
+  ],
+  "params": {
+    "aspect_ratio": "3:4",
+    "resolution": "2K",
+    "output_format": "png",
+    "post": "ImageMagick resize 1792x2400 -> 1800x2400, 600 DPI (3in x 4in print)"
+  },
+  "cost_usd": 0.08,
+  "project": "javis-insurance",
+  "created": "2026-12-02T19:08:01.131640+00:00"
+}
