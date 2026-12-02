@@ -1,0 +1,9 @@
+{
+  "type": "AD 7 v2, two cinematic variants: 3x4in tile, 1800x2400 px (600 DPI), flat PNG + print PDF at exact trim each",
+  "method": "Seedream cinematic text-free scenes (growth-pack cube: fal 01a23830-582d-77c2-b10e-2ddecb40b9fe; glass staircase: fal 01a23830-5879-7802-a96e-555e92426c39) + deterministic composition: floating glowing logo plate with real logo file, side-ruled kicker, gradient-glow hero type, glass checkmark panel, glowing outlined CTA pill, film grain. Rebuild script: generations/refs/build_zippilot_ad7_v2.py",
+  "recommended": "stairs variant",
+  "spec_compliance": "full-bleed, 0.2in safe area, no QR, no coupon borders, no ZipPilot branding, exact spelling, #7CE32C on #0A0E0F",
+  "cost_usd_estimate": 0.14,
+  "project": "innovat3",
+  "created": "2026-12-02T19:19:19Z"
+}
