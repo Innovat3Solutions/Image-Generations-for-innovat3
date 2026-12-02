@@ -1,0 +1,203 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family:'Poppins'; font-weight:500; src:url('assets/poppins-500.woff2') format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:600; src:url('assets/poppins-600.woff2') format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:700; src:url('assets/poppins-700.woff2') format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:800; src:url('assets/poppins-800.woff2') format('woff2'); }
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff;}
+.card{width:1800px;height:1500px;display:grid;grid-template-rows:600px 300px 600px;}
+.adrow{display:grid;grid-template-columns:repeat(4,450px);}
+.ad{position:relative;overflow:hidden;border:1px solid #E2E6EC;}
+.photo{width:100%;object-fit:cover;display:block;}
+.serif{font-family:'DejaVu Serif',Georgia,serif;}
+
+/* 1 Estrella */
+.estrella{background:#FBF3EF;text-align:center;}
+.estrella .ph{height:200px;}
+.estrella img.lg{height:62px;margin-top:18px;}
+.estrella .off{font-size:64px;font-weight:800;color:#A64D6D;line-height:1;margin-top:14px;letter-spacing:-1px;}
+.estrella .sub{font-size:25px;color:#6B4A52;font-weight:600;margin-top:6px;}
+.estrella .rule{width:64px;height:3px;background:#D9A6B4;margin:16px auto;}
+.estrella .svc{font-size:18px;color:#8A6670;font-weight:500;}
+.estrella .ct{font-size:20px;color:#5C3A44;font-weight:700;margin-top:12px;}
+
+/* 2 Buckeye */
+.buckeye{background:#fff;text-align:center;}
+.buckeye .bar{height:14px;background:#C62828;}
+.buckeye img.lg{height:96px;margin-top:20px;}
+.buckeye .off{font-size:84px;font-weight:800;color:#0A1E3C;line-height:1;margin-top:10px;}
+.buckeye .off small{font-size:34px;vertical-align:top;}
+.buckeye .what{font-size:30px;font-weight:800;color:#C62828;letter-spacing:1px;}
+.buckeye .reg{font-size:20px;color:#7A8699;font-weight:600;margin-top:4px;}
+.buckeye ul{list-style:none;margin-top:16px;font-size:19px;color:#33415C;font-weight:600;line-height:1.6;}
+.buckeye ul b{color:#2E7D32;}
+.buckeye .ft{position:absolute;bottom:0;left:0;right:0;background:#0A1E3C;color:#fff;font-weight:800;font-size:26px;padding:14px;}
+
+/* 3 Neighborly Loaf */
+.loaf{background:#F7EFE2;text-align:center;}
+.loaf .ph{height:230px;}
+.loaf img.lg{height:84px;margin-top:14px;}
+.loaf .off{font-size:56px;font-weight:700;color:#6B4423;font-style:italic;line-height:1.05;margin-top:8px;}
+.loaf .sub{font-size:24px;color:#8A6A45;font-weight:600;margin-top:4px;}
+.loaf .meta{font-size:17px;color:#9A7F5E;font-weight:500;margin-top:14px;letter-spacing:.5px;}
+.loaf .ct{font-size:20px;color:#5C4322;font-weight:700;margin-top:8px;}
+
+/* 4 Pintos */
+.pintos{background:#fff;text-align:center;}
+.pintos img.lg{height:120px;margin-top:14px;}
+.pintos .ph{height:218px;margin-top:10px;}
+.pintos .bot{position:absolute;bottom:0;left:0;right:0;background:#0E63B3;color:#fff;padding:18px 12px 16px;}
+.pintos .off{font-size:40px;font-weight:800;line-height:1.05;}
+.pintos .off span{color:#9FD8FF;font-size:24px;font-weight:700;}
+.pintos .meta{font-size:18px;font-weight:600;color:#CFE9FF;margin-top:6px;}
+.pintos .ct{font-size:22px;font-weight:800;margin-top:8px;}
+
+/* 5 GRC */
+.grc{background:linear-gradient(180deg,#17191C,#232629);text-align:center;color:#fff;}
+.grc .plate{background:#fff;margin:22px 60px 0;border-radius:10px;padding:14px 10px;}
+.grc .plate img{height:64px;}
+.grc .ph{height:178px;margin-top:18px;}
+.grc .off{font-size:42px;font-weight:700;line-height:1.12;margin-top:16px;color:#fff;padding:0 26px;}
+.grc .off b{color:#C9A227;font-weight:800;}
+.grc .sub{font-size:21px;color:#C9CDD4;font-weight:500;margin-top:8px;}
+.grc .ct{font-size:21px;color:#C9A227;font-weight:700;margin-top:14px;letter-spacing:.5px;}
+
+/* 6 Javis */
+.javis{background:#fff;text-align:center;}
+.javis img.lg{height:118px;margin-top:16px;}
+.javis .off{font-size:46px;font-weight:800;color:#0A1E3C;line-height:1.05;margin-top:10px;}
+.javis .plus{font-size:26px;font-weight:800;color:#C62828;margin-top:4px;}
+.javis .chips{display:flex;justify-content:center;gap:10px;margin-top:18px;}
+.javis .chip{background:#0A1E3C;color:#fff;font-weight:700;font-size:16px;border-radius:999px;padding:8px 16px;}
+.javis .esp{font-size:19px;color:#C62828;font-weight:700;margin-top:16px;font-style:italic;}
+.javis .ft{position:absolute;bottom:0;left:0;right:0;background:#C62828;color:#fff;font-weight:800;font-size:25px;padding:13px;}
+
+/* 7 Innovat3 */
+.inn{background:radial-gradient(ellipse 420px 300px at 50% 0%,#12240F,#0B0F10 70%);text-align:center;color:#fff;}
+.inn .plate{background:#fff;margin:24px 52px 0;border-radius:10px;padding:16px 12px;}
+.inn .plate img{height:54px;}
+.inn .pack{font-size:30px;font-weight:700;letter-spacing:2px;margin-top:24px;color:#DFE8DA;}
+.inn .off{font-size:92px;font-weight:800;color:#7CE32C;line-height:1;letter-spacing:-2px;}
+.inn ul{list-style:none;margin-top:20px;font-size:21px;font-weight:600;color:#C9D4C2;line-height:1.75;}
+.inn ul b{color:#7CE32C;}
+.inn .ct{font-size:21px;font-weight:700;color:#fff;margin-top:18px;border:2px solid #7CE32C;display:inline-block;border-radius:999px;padding:10px 26px;}
+
+/* 8 Avenix */
+.avenix{background:#fff;text-align:left;padding:0 34px;}
+.avenix .gbar{height:10px;background:linear-gradient(90deg,#17B26A,#0E7A4A);margin:0 -34px;}
+.avenix img.lg{height:66px;margin-top:26px;}
+.avenix .off{font-size:46px;font-weight:800;color:#0A1E3C;line-height:1.08;margin-top:22px;letter-spacing:-1px;}
+.avenix .off em{font-style:normal;color:#17B26A;}
+.avenix .sub{font-size:22px;color:#5B7194;font-weight:500;margin-top:14px;line-height:1.45;}
+.avenix ul{list-style:none;margin-top:18px;font-size:20px;color:#33415C;font-weight:600;line-height:1.7;}
+.avenix ul b{color:#17B26A;}
+.avenix .ct{position:absolute;bottom:26px;left:34px;font-size:21px;font-weight:800;color:#0E7A4A;letter-spacing:.5px;}
+
+/* Banner */
+.banner{background:linear-gradient(100deg,#0A1E3C 0%,#113158 55%,#0A1E3C 100%);display:flex;align-items:center;padding:0 40px;gap:36px;color:#fff;border-top:3px solid #2F80ED;border-bottom:3px solid #2F80ED;}
+.banner .zp{display:flex;align-items:center;gap:18px;min-width:470px;}
+.banner .zp img{width:130px;height:130px;}
+.banner .zp .t1{font-size:24px;font-weight:600;color:#9DC3F5;}
+.banner .zp .t2{font-size:58px;font-weight:800;letter-spacing:-1px;line-height:1;}
+.banner .zp .t2 b{color:#2F80ED;}
+.banner .zp .t3{font-size:19px;font-weight:700;letter-spacing:4px;color:#8FB7E8;margin-top:6px;}
+.banner .mid{flex:1;border-left:2px solid rgba(157,195,245,.3);padding-left:36px;}
+.banner .mid h2{font-size:44px;font-weight:800;line-height:1.05;}
+.banner .mid h2 span{color:#5BC236;}
+.banner .mid p{font-size:21px;font-weight:500;color:#C9DCF5;margin-top:10px;line-height:1.4;max-width:660px;}
+.banner .qr{display:flex;align-items:center;gap:20px;}
+.banner .qr .box{background:#fff;border-radius:14px;padding:16px;}
+.banner .qr .box img{width:190px;height:190px;display:block;}
+.banner .qr .cta{font-size:25px;font-weight:800;line-height:1.3;color:#fff;width:170px;}
+.banner .qr .cta b{color:#5BC236;}
+</style></head><body>
+<div class="card">
+  <div class="adrow">
+    <div class="ad estrella">
+      <img class="photo ph" src="assets/mkph_spa.png">
+      <img class="lg" src="assets/estrella.png">
+      <div class="off serif">20% OFF</div>
+      <div class="sub">your first visit</div>
+      <div class="rule"></div>
+      <div class="svc">Med Spa &middot; Aesthetics &middot; Wellness</div>
+      <div class="ct">(305) 555-0159 &middot; estrellamedspa.com</div>
+    </div>
+    <div class="ad buckeye">
+      <div class="bar"></div>
+      <img class="lg" src="assets/buckeye.png">
+      <div class="off"><small>$</small>79</div>
+      <div class="what">DRAIN CLEANING</div>
+      <div class="reg">Regularly $129</div>
+      <ul><li><b>&#10003;</b> 24/7 Emergency Service</li><li><b>&#10003;</b> Licensed &amp; Insured</li><li><b>&#10003;</b> Serving Florida Since 2008</li></ul>
+      <div class="ft">CALL (305) 555-0176</div>
+    </div>
+    <div class="ad loaf">
+      <img class="photo ph" src="assets/mkph_bakery.png">
+      <img class="lg" src="assets/neighborly-loaf.png">
+      <div class="off serif">Free Coffee</div>
+      <div class="sub serif">with any pastry</div>
+      <div class="meta">FRESH DAILY &middot; FAMILY OWNED SINCE 2015</div>
+      <div class="ct">(305) 555-0121 &middot; neighborlyloaf.com</div>
+    </div>
+    <div class="ad pintos">
+      <img class="lg" src="assets/pintos-pressure-washing.png">
+      <img class="photo ph" src="assets/mkph_driveway.png">
+      <div class="bot">
+        <div class="off"><span>DRIVEWAY WASH</span><br>from $89</div>
+        <div class="meta">Soft-Wash Safe &middot; Same-Week Booking</div>
+        <div class="ct">(305) 555-0154</div>
+      </div>
+    </div>
+  </div>
+  <div class="banner">
+    <div class="zp">
+      <img src="assets/logo-mark.png">
+      <div>
+        <div class="t1">The</div>
+        <div class="t2">Zip<b>Pilot</b></div>
+        <div class="t3">LOCAL OFFERS NETWORK</div>
+      </div>
+    </div>
+    <div class="mid">
+      <h2>One Card. <span>Multiple Offers.</span></h2>
+      <p>Discover exclusive offers from local businesses in your neighborhood. Scan, explore and redeem your favorite promotions, all in one place.</p>
+    </div>
+    <div class="qr">
+      <div class="box"><img src="assets/qr-thezippilot.png"></div>
+      <div class="cta">SCAN TO VIEW <b>ALL OFFERS</b></div>
+    </div>
+  </div>
+  <div class="adrow">
+    <div class="ad grc">
+      <div class="plate"><img src="assets/grc.png"></div>
+      <img class="photo ph" src="assets/mkph_house.png">
+      <div class="off serif"><b>FREE</b> Home-Value Report</div>
+      <div class="sub">Know exactly what your home is worth.</div>
+      <div class="ct">(305) 555-0170 &middot; GETREADYCLOSE.COM</div>
+    </div>
+    <div class="ad javis">
+      <img class="lg" src="assets/javis-insurance.png">
+      <div class="off">FREE POLICY<br>REVIEW</div>
+      <div class="plus">+ bundle quote</div>
+      <div class="chips"><span class="chip">AUTO</span><span class="chip">HOME</span><span class="chip">COMMERCIAL</span><span class="chip">HEALTH</span></div>
+      <div class="esp">Hablamos Espa&ntilde;ol</div>
+      <div class="ft">(305) 555-0183 &middot; javisinsurance.com</div>
+    </div>
+    <div class="ad inn">
+      <div class="plate"><img src="assets/innovat3.png"></div>
+      <div class="pack">BUSINESS GROWTH PACK</div>
+      <div class="off">20% OFF</div>
+      <ul><li><b>&#9656;</b> Automation &amp; Workflows</li><li><b>&#9656;</b> CRM &amp; Lead Nurture</li><li><b>&#9656;</b> Marketing Campaigns</li></ul>
+      <div class="ct">Free growth consultation</div>
+    </div>
+    <div class="ad avenix">
+      <div class="gbar"></div>
+      <img class="lg" src="assets/avenix.png">
+      <div class="off">FREE <em>AI Readiness</em><br>Audit</div>
+      <div class="sub">See where AI saves your business hours every single week.</div>
+      <ul><li><b>&#10003;</b> Workflow automation</li><li><b>&#10003;</b> AI assistants &amp; chat</li><li><b>&#10003;</b> Smart reporting</li></ul>
+      <div class="ct">BOOK YOUR FREE AUDIT &#8594;</div>
+    </div>
+  </div>
+</div>
+</body></html>

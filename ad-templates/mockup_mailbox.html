@@ -1,0 +1,34 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face { font-family:'Poppins'; font-weight:600; src:url('assets/poppins-600.woff2') format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:700; src:url('assets/poppins-700.woff2') format('woff2'); }
+@font-face { font-family:'Poppins'; font-weight:800; src:url('assets/poppins-800.woff2') format('woff2'); }
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:3000px;height:2000px;font-family:'Poppins',sans-serif;background:#F4F6F9;overflow:hidden;}
+.photo{position:relative;width:3000px;height:1600px;overflow:hidden;}
+.photo .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.cardwrap{position:absolute;left:50%;top:64px;transform:translateX(-50%) perspective(4200px) rotateX(3.5deg) rotateZ(-1.6deg);}
+.cardwrap img{width:1700px;display:block;border-radius:10px;box-shadow:0 60px 120px rgba(5,15,30,.55), 0 12px 30px rgba(5,15,30,.4);}
+.cardwrap::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:7px;background:linear-gradient(180deg,#d8dde3,#aeb5bd);border-radius:0 0 10px 10px;transform:skewX(-30deg);}
+.legend{height:400px;background:#fff;border-top:4px solid #0A1E3C;display:flex;align-items:center;justify-content:center;gap:110px;padding:0 120px;}
+.legend .title{width:430px;}
+.legend .title h3{font-size:44px;font-weight:800;color:#0A1E3C;line-height:1.1;}
+.legend .title p{font-size:24px;font-weight:600;color:#5B7194;margin-top:10px;}
+.slot{display:flex;flex-direction:column;align-items:center;gap:16px;}
+.slot .box{border:4px solid #2F80ED;background:#EAF2FD;border-radius:6px;height:200px;}
+.slot.hl .box{width:75px;}
+.slot.fl .box{width:150px;border-color:#0A1E3C;background:#E8EDF5;}
+.slot.dl .box{width:300px;border-color:#3E9A1E;background:#EDF8E6;}
+.slot .nm{font-size:27px;font-weight:800;color:#0A1E3C;}
+.slot .dim{font-size:22px;font-weight:600;color:#5B7194;}
+</style></head><body>
+<div class="photo">
+  <img class="bg" src="assets/mkbg_mailbox.png">
+  <div class="cardwrap"><img src="assets/card_full.png"></div>
+</div>
+<div class="legend">
+  <div class="title"><h3>Advertising Placements</h3><p>Three slot sizes on every ZipPilot card.</p></div>
+  <div class="slot hl"><div class="box"></div><div class="nm">HALF SLOT</div><div class="dim">1.5" &times; 4"</div></div>
+  <div class="slot fl"><div class="box"></div><div class="nm">FULL SLOT</div><div class="dim">3" &times; 4"</div></div>
+  <div class="slot dl"><div class="box"></div><div class="nm">DOUBLE SLOT</div><div class="dim">6" &times; 4"</div></div>
+</div>
+</body></html>

@@ -127,3 +127,17 @@ top left in navy plus green. Scenes are text-free with a clean upper third.
 Wien Energie homage: a poodle caught paws-up in a motion-sensor spotlight at night, the
 actual printed card (card_front design) composited at its feet at true postcard size via nano-banana-2/edit, open mailbox behind. "Caught red-pawed. 16 local deals on
 one card. People get protective." Tiny copy bottom left in the dark zone, logo bottom right.
+
+## Full card + mailbox product mockup (card_full.html, mockup_mailbox.html)
+
+card_full.html is the complete 12x10 landscape mailer (8 full slots + central banner),
+built to the media-kit spec: top/bottom rows of four 3"x4" ads, 12"x2" ZipPilot banner
+with the single real QR. Each ad is independently designed around the REAL logo files
+pulled from the production site (/logos/*), with offers taken from the site's own
+offers dataset (Buckeye $79 drain cleaning, Neighborly Loaf free coffee, Estrella 20%
+off, Pinto's $89 driveway wash, GRC free home-value report, Javi's free policy review).
+Innovat3's offer follows the user's supplied reference; Avenix AI's audit offer is a
+placeholder to verify. mockup_mailbox.html composites the card render over the AI
+mailbox scene (text-free) and adds the slot-size legend strip (half/full/double)
+outside the photo, per the spec. Render via scratch render_cardfull.js + render_mock.js
+(1800x1500@2x and 3000x2000).
