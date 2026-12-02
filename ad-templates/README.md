@@ -174,3 +174,11 @@ Top-down marble-counter scene with the card at TRUE physical scale: the cappucci
 saucer (~6in) anchors the card at 12in wide (~115px/in in this frame). Card fully
 visible, slight rotation, soft flat shadow; monstera leaf, coffee and house keys
 provide size reference and lifestyle warmth.
+
+## Scene set 2 (mockup_doormat / mockup_corkboard / mockup_nighttable)
+
+Three more true-scale scenes of the final card, each a different story, angle and mood:
+doormat delivery (top-down, morning sun, 30in coir mat and sneakers as scale anchors;
+sneaker branding edit-passed away), entryway corkboard (frontal, pinned with a CSS
+pushpin among blank 3in sticky notes), and evening coffee table (lamp glow, tea and
+reading glasses, warm light overlay on the card). Card fully visible in all three.
