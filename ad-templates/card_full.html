@@ -7,149 +7,198 @@
 body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff;}
 .card{width:1800px;height:1500px;display:grid;grid-template-rows:600px 300px 600px;}
 .adrow{display:grid;grid-template-columns:repeat(4,450px);}
-.ad{position:relative;overflow:hidden;border:1px solid #E2E6EC;}
-.photo{width:100%;object-fit:cover;display:block;}
+.ad{position:relative;overflow:hidden;}
+.ad+.ad{border-left:1px solid rgba(10,30,60,.14);}
 .serif{font-family:'DejaVu Serif',Georgia,serif;}
+.kick{font-weight:700;letter-spacing:3px;}
+.bleed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
 
-/* 1 Estrella */
-.estrella{background:#FBF3EF;text-align:center;}
-.estrella .ph{height:200px;}
-.estrella img.lg{height:62px;margin-top:18px;}
-.estrella .off{font-size:64px;font-weight:800;color:#A64D6D;line-height:1;margin-top:14px;letter-spacing:-1px;}
-.estrella .sub{font-size:25px;color:#6B4A52;font-weight:600;margin-top:6px;}
-.estrella .rule{width:64px;height:3px;background:#D9A6B4;margin:16px auto;}
-.estrella .svc{font-size:18px;color:#8A6670;font-weight:500;}
-.estrella .ct{font-size:20px;color:#5C3A44;font-weight:700;margin-top:12px;}
+/* ESTRELLA — warm clinical light */
+.est{background:#FDF8F2;text-align:center;}
+.est .ph{position:absolute;top:0;left:0;right:0;height:260px;object-fit:cover;width:100%;}
+.est .fade{position:absolute;top:170px;left:0;right:0;height:92px;background:linear-gradient(180deg,rgba(253,248,242,0),#FDF8F2);}
+.est .in{position:absolute;top:262px;left:0;right:0;}
+.est img.lg{height:56px;}
+.est .kick{font-size:15px;color:#B0486B;margin-top:16px;}
+.est .off{font-size:96px;font-weight:800;color:#0A1E3C;line-height:.95;letter-spacing:-3px;margin-top:6px;}
+.est .off span{font-size:30px;font-weight:700;color:#B0486B;letter-spacing:0;}
+.est ul{list-style:none;margin-top:16px;font-size:17.5px;color:#6B5560;font-weight:600;line-height:1.75;}
+.est ul b{color:#B0486B;}
+.est .ft{position:absolute;bottom:0;left:0;right:0;background:#B0486B;color:#fff;font-weight:700;font-size:21px;padding:13px;}
+.est .ft b{font-weight:800;}
 
-/* 2 Buckeye */
-.buckeye{background:#fff;text-align:center;}
-.buckeye .bar{height:14px;background:#C62828;}
-.buckeye img.lg{height:96px;margin-top:20px;}
-.buckeye .off{font-size:84px;font-weight:800;color:#0A1E3C;line-height:1;margin-top:10px;}
-.buckeye .off small{font-size:34px;vertical-align:top;}
-.buckeye .what{font-size:30px;font-weight:800;color:#C62828;letter-spacing:1px;}
-.buckeye .reg{font-size:20px;color:#7A8699;font-weight:600;margin-top:4px;}
-.buckeye ul{list-style:none;margin-top:16px;font-size:19px;color:#33415C;font-weight:600;line-height:1.6;}
-.buckeye ul b{color:#2E7D32;}
-.buckeye .ft{position:absolute;bottom:0;left:0;right:0;background:#0A1E3C;color:#fff;font-weight:800;font-size:26px;padding:14px;}
+/* BEST VISION EYE CARE — fresh white/teal */
+.bve{background:#fff;text-align:center;}
+.bve .lock{margin-top:24px;}
+.bve .lock .n{font-size:40px;font-weight:800;color:#0B63B8;letter-spacing:-1px;line-height:1;}
+.bve .lock .swoosh{width:150px;height:10px;margin:4px auto 0;}
+.bve .lock .s{font-size:16px;font-weight:700;letter-spacing:6px;color:#0FA3A3;margin-top:6px;}
+.bve .ph{display:block;width:100%;height:200px;object-fit:cover;margin-top:18px;}
+.bve .kick{font-size:15px;color:#0A1E3C;margin-top:18px;}
+.bve .off{font-size:86px;font-weight:800;color:#0FA3A3;line-height:1;letter-spacing:-2px;}
+.bve ul{list-style:none;margin-top:12px;font-size:17.5px;color:#48626E;font-weight:600;line-height:1.7;}
+.bve ul b{color:#0FA3A3;}
+.bve .ft{position:absolute;bottom:0;left:0;right:0;background:#0FA3A3;color:#fff;font-weight:700;font-size:18.5px;padding:14px 6px;white-space:nowrap;}
 
-/* 3 Neighborly Loaf */
-.loaf{background:#F7EFE2;text-align:center;}
-.loaf .ph{height:230px;}
-.loaf img.lg{height:84px;margin-top:14px;}
-.loaf .off{font-size:56px;font-weight:700;color:#6B4423;font-style:italic;line-height:1.05;margin-top:8px;}
-.loaf .sub{font-size:24px;color:#8A6A45;font-weight:600;margin-top:4px;}
-.loaf .meta{font-size:17px;color:#9A7F5E;font-weight:500;margin-top:14px;letter-spacing:.5px;}
-.loaf .ct{font-size:20px;color:#5C4322;font-weight:700;margin-top:8px;}
+/* RUIZ LEGAL — ivory luxury serif */
+.ruiz{background:#F6F1E6;text-align:center;}
+.ruiz .frame{position:absolute;inset:16px;border:2px solid #C9A227;pointer-events:none;}
+.ruiz img.lg{height:92px;margin-top:52px;}
+.ruiz .rule{width:70px;height:2px;background:#C9A227;margin:26px auto;}
+.ruiz .kick{font-size:17px;color:#C9A227;letter-spacing:5px;}
+.ruiz .off{font-size:40px;font-weight:700;color:#0F2740;line-height:1.14;margin-top:10px;padding:0 34px;}
+.ruiz ul{list-style:none;margin-top:26px;font-size:20px;color:#5A5243;font-weight:500;line-height:2.0;}
+.ruiz ul b{color:#C9A227;font-size:14px;vertical-align:2px;}
+.ruiz .ft{position:absolute;bottom:34px;left:0;right:0;font-weight:700;font-size:21px;color:#0F2740;}
 
-/* 4 Pintos */
-.pintos{background:#fff;text-align:center;}
-.pintos img.lg{height:120px;margin-top:14px;}
-.pintos .ph{height:218px;margin-top:10px;}
-.pintos .bot{position:absolute;bottom:0;left:0;right:0;background:#0E63B3;color:#fff;padding:18px 12px 16px;}
-.pintos .off{font-size:40px;font-weight:800;line-height:1.05;}
-.pintos .off span{color:#9FD8FF;font-size:24px;font-weight:700;}
-.pintos .meta{font-size:18px;font-weight:600;color:#CFE9FF;margin-top:6px;}
-.pintos .ct{font-size:22px;font-weight:800;margin-top:8px;}
+/* BEST VISION ACCOUNTING — deep navy fintech */
+.bva{background:linear-gradient(180deg,#0A1E3C,#0D2650);text-align:center;color:#fff;}
+.bva .lock{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:14px;}
+.bva .mono{width:64px;height:64px;border-radius:50%;background:#fff;color:#0A1E3C;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center;font-family:'DejaVu Serif',Georgia,serif;}
+.bva .lt{text-align:left;}
+.bva .lt .n{font-size:27px;font-weight:800;line-height:1;}
+.bva .lt .s{font-size:14px;font-weight:700;letter-spacing:4px;color:#7FB5FF;margin-top:4px;}
+.bva .ph{display:block;width:100%;height:188px;object-fit:cover;margin-top:20px;filter:saturate(.85);}
+.bva .kick{font-size:15px;color:#7FB5FF;margin-top:18px;}
+.bva .off{font-size:98px;font-weight:800;line-height:1;letter-spacing:-3px;}
+.bva ul{list-style:none;margin-top:12px;font-size:17.5px;color:#C9DCF5;font-weight:600;line-height:1.7;}
+.bva ul b{color:#5BC236;}
+.bva .ft{position:absolute;bottom:0;left:0;right:0;background:#2F80ED;color:#fff;font-weight:700;font-size:21px;padding:13px;}
 
-/* 5 GRC */
-.grc{background:linear-gradient(180deg,#17191C,#232629);text-align:center;color:#fff;}
-.grc .plate{background:#fff;margin:22px 60px 0;border-radius:10px;padding:14px 10px;}
-.grc .plate img{height:64px;}
-.grc .ph{height:178px;margin-top:18px;}
-.grc .off{font-size:42px;font-weight:700;line-height:1.12;margin-top:16px;color:#fff;padding:0 26px;}
-.grc .off b{color:#C9A227;font-weight:800;}
-.grc .sub{font-size:21px;color:#C9CDD4;font-weight:500;margin-top:8px;}
-.grc .ct{font-size:21px;color:#C9A227;font-weight:700;margin-top:14px;letter-spacing:.5px;}
+/* GRC LENDING — cinematic full-bleed */
+.grc2{color:#fff;text-align:left;}
+.grc2 .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,12,22,.55) 0%,rgba(6,12,22,.28) 34%,rgba(6,12,22,.86) 66%,rgba(6,12,22,.96) 100%);}
+.grc2 .plate{position:absolute;top:24px;left:24px;background:#fff;border-radius:8px;padding:10px 16px;}
+.grc2 .plate img{height:44px;display:block;}
+.grc2 .in{position:absolute;left:30px;right:30px;bottom:66px;}
+.grc2 .kick{font-size:14px;color:#E3C568;}
+.grc2 .off{font-size:92px;font-weight:800;line-height:1;letter-spacing:-3px;margin-top:8px;}
+.grc2 .what{font-size:27px;font-weight:800;color:#E3C568;letter-spacing:1px;margin-top:2px;}
+.grc2 ul{list-style:none;margin-top:14px;font-size:17.5px;font-weight:600;color:#E8EDF5;line-height:1.65;}
+.grc2 ul b{color:#E3C568;}
+.grc2 .ft{position:absolute;bottom:0;left:0;right:0;background:rgba(6,12,22,.92);border-top:1px solid rgba(227,197,104,.5);color:#fff;font-weight:700;font-size:19.5px;padding:13px 0;text-align:center;}
 
-/* 6 Javis */
-.javis{background:#fff;text-align:center;}
-.javis img.lg{height:118px;margin-top:16px;}
-.javis .off{font-size:46px;font-weight:800;color:#0A1E3C;line-height:1.05;margin-top:10px;}
-.javis .plus{font-size:26px;font-weight:800;color:#C62828;margin-top:4px;}
-.javis .chips{display:flex;justify-content:center;gap:10px;margin-top:18px;}
-.javis .chip{background:#0A1E3C;color:#fff;font-weight:700;font-size:16px;border-radius:999px;padding:8px 16px;}
-.javis .esp{font-size:19px;color:#C62828;font-weight:700;margin-top:16px;font-style:italic;}
-.javis .ft{position:absolute;bottom:0;left:0;right:0;background:#C62828;color:#fff;font-weight:800;font-size:25px;padding:13px;}
+/* IN HANDSOME BARBELL — dark iron */
+.ihb{color:#fff;text-align:center;}
+.ihb .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.82) 0%,rgba(8,8,10,.35) 38%,rgba(8,8,10,.9) 72%,rgba(8,8,10,.97) 100%);}
+.ihb .lock{position:absolute;top:26px;left:0;right:0;}
+.ihb .bb{width:170px;height:26px;margin:0 auto;}
+.ihb .n{font-size:30px;font-weight:800;letter-spacing:2px;margin-top:10px;}
+.ihb .s{font-size:15px;font-weight:700;letter-spacing:8px;color:#E53935;margin-top:4px;}
+.ihb .in{position:absolute;left:24px;right:24px;bottom:64px;}
+.ihb .kick{font-size:14.5px;color:#E53935;}
+.ihb .off{font-size:112px;font-weight:800;line-height:.95;letter-spacing:-4px;}
+.ihb .what{font-size:28px;font-weight:800;letter-spacing:3px;color:#E53935;}
+.ihb .plus{font-size:19px;font-weight:600;color:#E8E8E8;margin-top:8px;}
+.ihb ul{list-style:none;margin-top:12px;font-size:17px;font-weight:600;color:#D9D9D9;line-height:1.6;}
+.ihb ul b{color:#E53935;}
+.ihb .ft{position:absolute;bottom:0;left:0;right:0;background:#B71C1C;color:#fff;font-weight:800;font-size:21px;padding:13px;}
 
-/* 7 Innovat3 */
-.inn{background:radial-gradient(ellipse 420px 300px at 50% 0%,#12240F,#0B0F10 70%);text-align:center;color:#fff;}
-.inn .plate{background:#fff;margin:24px 52px 0;border-radius:10px;padding:16px 12px;}
-.inn .plate img{height:54px;}
-.inn .pack{font-size:30px;font-weight:700;letter-spacing:2px;margin-top:24px;color:#DFE8DA;}
-.inn .off{font-size:92px;font-weight:800;color:#7CE32C;line-height:1;letter-spacing:-2px;}
-.inn ul{list-style:none;margin-top:20px;font-size:21px;font-weight:600;color:#C9D4C2;line-height:1.75;}
+/* INNOVAT3 — dark tech green */
+.inn{background:radial-gradient(ellipse 430px 320px at 50% -40px,#14270F,#0A0E0F 72%);text-align:center;color:#fff;}
+.inn .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(124,227,44,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(124,227,44,.06) 1px,transparent 1px);background-size:44px 44px;}
+.inn .plate{position:relative;background:#fff;margin:28px 56px 0;border-radius:10px;padding:15px 12px;}
+.inn .plate img{height:50px;}
+.inn .kick{position:relative;font-size:15.5px;color:#DFE8DA;margin-top:26px;letter-spacing:4px;}
+.inn .off{position:relative;font-size:96px;font-weight:800;color:#7CE32C;line-height:1;letter-spacing:-3px;margin-top:4px;text-shadow:0 0 44px rgba(124,227,44,.35);}
+.inn ul{position:relative;list-style:none;margin-top:20px;font-size:19.5px;font-weight:600;color:#C9D4C2;line-height:1.85;}
 .inn ul b{color:#7CE32C;}
-.inn .ct{font-size:21px;font-weight:700;color:#fff;margin-top:18px;border:2px solid #7CE32C;display:inline-block;border-radius:999px;padding:10px 26px;}
+.inn .ct{position:relative;font-size:19.5px;font-weight:700;color:#fff;margin-top:20px;border:2px solid #7CE32C;display:inline-block;border-radius:999px;padding:10px 28px;}
 
-/* 8 Avenix */
-.avenix{background:#fff;text-align:left;padding:0 34px;}
-.avenix .gbar{height:10px;background:linear-gradient(90deg,#17B26A,#0E7A4A);margin:0 -34px;}
-.avenix img.lg{height:66px;margin-top:26px;}
-.avenix .off{font-size:46px;font-weight:800;color:#0A1E3C;line-height:1.08;margin-top:22px;letter-spacing:-1px;}
-.avenix .off em{font-style:normal;color:#17B26A;}
-.avenix .sub{font-size:22px;color:#5B7194;font-weight:500;margin-top:14px;line-height:1.45;}
-.avenix ul{list-style:none;margin-top:18px;font-size:20px;color:#33415C;font-weight:600;line-height:1.7;}
-.avenix ul b{color:#17B26A;}
-.avenix .ct{position:absolute;bottom:26px;left:34px;font-size:21px;font-weight:800;color:#0E7A4A;letter-spacing:.5px;}
+/* JAVIS — white classic */
+.jav{background:#fff;text-align:center;}
+.jav .top{height:10px;background:linear-gradient(90deg,#0A1E3C 50%,#C62828 50%);}
+.jav img.lg{height:104px;margin-top:20px;}
+.jav .kick{font-size:14.5px;color:#0A1E3C;margin-top:16px;}
+.jav .off{font-size:84px;font-weight:800;color:#C62828;line-height:.95;letter-spacing:-2px;margin-top:4px;}
+.jav .what{font-size:30px;font-weight:800;color:#0A1E3C;letter-spacing:1px;}
+.jav .plus{font-size:21px;font-weight:700;color:#C62828;font-style:italic;margin-top:6px;}
+.jav .chips{display:flex;justify-content:center;gap:9px;margin-top:18px;}
+.jav .chip{background:#0A1E3C;color:#fff;font-weight:700;font-size:14.5px;border-radius:999px;padding:8px 15px;}
+.jav .esp{font-size:18px;color:#5B7194;font-weight:600;font-style:italic;margin-top:14px;}
+.jav .ft{position:absolute;bottom:0;left:0;right:0;background:#0A1E3C;color:#fff;font-weight:700;font-size:20px;padding:13px;}
 
-/* Banner */
-.banner{background:linear-gradient(100deg,#0A1E3C 0%,#113158 55%,#0A1E3C 100%);display:flex;align-items:center;padding:0 40px;gap:36px;color:#fff;border-top:3px solid #2F80ED;border-bottom:3px solid #2F80ED;}
-.banner .zp{display:flex;align-items:center;gap:18px;min-width:470px;}
-.banner .zp img{width:130px;height:130px;}
-.banner .zp .t1{font-size:24px;font-weight:600;color:#9DC3F5;}
-.banner .zp .t2{font-size:58px;font-weight:800;letter-spacing:-1px;line-height:1;}
+/* BANNER — fully branded */
+.banner{position:relative;background:linear-gradient(100deg,#07162C 0%,#0E2A52 46%,#0A1E3C 100%);display:flex;align-items:center;padding:0 44px;gap:40px;color:#fff;overflow:hidden;border-top:4px solid #2F80ED;border-bottom:4px solid #2F80ED;}
+.banner svg.motif{position:absolute;inset:0;width:100%;height:100%;}
+.banner .glow{position:absolute;right:-80px;top:-120px;width:520px;height:520px;background:radial-gradient(circle,rgba(91,194,54,.16),transparent 65%);}
+.banner .zp{position:relative;display:flex;align-items:center;gap:20px;min-width:480px;}
+.banner .zp img{width:148px;height:148px;filter:drop-shadow(0 6px 18px rgba(0,0,0,.45));}
+.banner .zp .t1{font-size:23px;font-weight:600;color:#9DC3F5;line-height:1;}
+.banner .zp .t2{font-size:62px;font-weight:800;letter-spacing:-1px;line-height:1.05;}
 .banner .zp .t2 b{color:#2F80ED;}
-.banner .zp .t3{font-size:19px;font-weight:700;letter-spacing:4px;color:#8FB7E8;margin-top:6px;}
-.banner .mid{flex:1;border-left:2px solid rgba(157,195,245,.3);padding-left:36px;}
-.banner .mid h2{font-size:44px;font-weight:800;line-height:1.05;}
+.banner .zp .t3{font-size:17.5px;font-weight:700;letter-spacing:5px;color:#5BC236;margin-top:7px;}
+.banner .mid{position:relative;flex:1;border-left:2px solid rgba(157,195,245,.28);padding-left:40px;}
+.banner .mid h2{font-size:46px;font-weight:800;line-height:1.02;letter-spacing:-1px;}
 .banner .mid h2 span{color:#5BC236;}
-.banner .mid p{font-size:21px;font-weight:500;color:#C9DCF5;margin-top:10px;line-height:1.4;max-width:660px;}
-.banner .qr{display:flex;align-items:center;gap:20px;}
-.banner .qr .box{background:#fff;border-radius:14px;padding:16px;}
-.banner .qr .box img{width:190px;height:190px;display:block;}
-.banner .qr .cta{font-size:25px;font-weight:800;line-height:1.3;color:#fff;width:170px;}
-.banner .qr .cta b{color:#5BC236;}
+.banner .mid p{font-size:19.5px;font-weight:500;color:#C9DCF5;margin-top:9px;line-height:1.38;max-width:640px;}
+.banner .chips{display:flex;gap:12px;margin-top:13px;}
+.banner .bchip{border:1.5px solid rgba(157,195,245,.45);border-radius:999px;font-size:13.5px;font-weight:600;color:#D7E4F7;padding:6px 14px;white-space:nowrap;}
+.banner .bchip b{color:#5BC236;font-weight:700;}
+.banner .qr{position:relative;display:flex;align-items:center;gap:22px;}
+.banner .qrbox{position:relative;background:#fff;border-radius:16px;padding:15px;box-shadow:0 10px 36px rgba(0,0,0,.4);}
+.banner .qrbox img{width:188px;height:188px;display:block;}
+.banner .tick{position:absolute;width:30px;height:30px;border:4px solid #5BC236;}
+.banner .tick.tl{top:-9px;left:-9px;border-right:none;border-bottom:none;border-radius:8px 0 0 0;}
+.banner .tick.br{bottom:-9px;right:-9px;border-left:none;border-top:none;border-radius:0 0 8px 0;}
+.banner .cta{font-size:25px;font-weight:800;line-height:1.3;width:172px;}
+.banner .cta b{color:#5BC236;}
+.banner .cta .arr{font-size:30px;color:#5BC236;margin-top:6px;}
 </style></head><body>
 <div class="card">
   <div class="adrow">
-    <div class="ad estrella">
-      <img class="photo ph" src="assets/mkph_spa.png">
-      <img class="lg" src="assets/estrella.png">
-      <div class="off serif">20% OFF</div>
-      <div class="sub">your first visit</div>
-      <div class="rule"></div>
-      <div class="svc">Med Spa &middot; Aesthetics &middot; Wellness</div>
-      <div class="ct">(305) 555-0159 &middot; estrellamedspa.com</div>
-    </div>
-    <div class="ad buckeye">
-      <div class="bar"></div>
-      <img class="lg" src="assets/buckeye.png">
-      <div class="off"><small>$</small>79</div>
-      <div class="what">DRAIN CLEANING</div>
-      <div class="reg">Regularly $129</div>
-      <ul><li><b>&#10003;</b> 24/7 Emergency Service</li><li><b>&#10003;</b> Licensed &amp; Insured</li><li><b>&#10003;</b> Serving Florida Since 2008</li></ul>
-      <div class="ft">CALL (305) 555-0176</div>
-    </div>
-    <div class="ad loaf">
-      <img class="photo ph" src="assets/mkph_bakery.png">
-      <img class="lg" src="assets/neighborly-loaf.png">
-      <div class="off serif">Free Coffee</div>
-      <div class="sub serif">with any pastry</div>
-      <div class="meta">FRESH DAILY &middot; FAMILY OWNED SINCE 2015</div>
-      <div class="ct">(305) 555-0121 &middot; neighborlyloaf.com</div>
-    </div>
-    <div class="ad pintos">
-      <img class="lg" src="assets/pintos-pressure-washing.png">
-      <img class="photo ph" src="assets/mkph_driveway.png">
-      <div class="bot">
-        <div class="off"><span>DRIVEWAY WASH</span><br>from $89</div>
-        <div class="meta">Soft-Wash Safe &middot; Same-Week Booking</div>
-        <div class="ct">(305) 555-0154</div>
+    <div class="ad est">
+      <img class="ph" src="assets/v2_med.png"><div class="fade"></div>
+      <div class="in">
+        <img class="lg" src="assets/estrella.png">
+        <div class="kick">COMMUNITY HEALTH PLAN</div>
+        <div class="off">$59<span>/MO</span></div>
+        <ul><li><b>&#10003;</b> Primary care access 24/7</li><li><b>&#10003;</b> Specialists in under a week</li><li><b>&#10003;</b> Multiple convenient locations</li></ul>
       </div>
+      <div class="ft">(305) 555-0159 &middot; <b>estrellamedspa.com</b></div>
+    </div>
+    <div class="ad bve">
+      <div class="lock">
+        <div class="n">Best Vision</div>
+        <svg class="swoosh" viewBox="0 0 150 10"><path d="M2 8 Q75 -4 148 6" stroke="#0FA3A3" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
+        <div class="s">EYE CARE</div>
+      </div>
+      <img class="ph" src="assets/v2_eye.png">
+      <div class="kick">COMPLETE EYE EXAM</div>
+      <div class="off">50% OFF</div>
+      <ul><li><b>&#10003;</b> Comprehensive exam</li><li><b>&#10003;</b> Vision screening</li><li><b>&#10003;</b> Prescription update</li></ul>
+      <div class="ft">(305) 555-0145 &middot; Schedule your exam today</div>
+    </div>
+    <div class="ad ruiz">
+      <div class="frame"></div>
+      <img class="lg" src="assets/ruiz-legal.png">
+      <div class="rule"></div>
+      <div class="kick serif">COMPLIMENTARY</div>
+      <div class="off serif">30-Minute Legal<br>Consultation</div>
+      <ul class="serif"><li><b>&#9670;</b> Estate Planning</li><li><b>&#9670;</b> Wills &amp; Trusts</li><li><b>&#9670;</b> Real Estate Law</li></ul>
+      <div class="ft">(305) 555-0136 &middot; ruizlegal.com</div>
+    </div>
+    <div class="ad bva">
+      <div class="lock">
+        <div class="mono">BA</div>
+        <div class="lt"><div class="n">Best Vision</div><div class="s">ACCOUNTING</div></div>
+      </div>
+      <img class="ph" src="assets/v2_acct.png">
+      <div class="kick">TAX PREP SPECIAL</div>
+      <div class="off">$99</div>
+      <ul><li><b>&#10003;</b> Individual &amp; business returns</li><li><b>&#10003;</b> IRS support</li><li><b>&#10003;</b> Year-round advisory</li></ul>
+      <div class="ft">(305) 555-0146 &middot; Book your tax review</div>
     </div>
   </div>
   <div class="banner">
+    <svg class="motif" viewBox="0 0 1800 300" preserveAspectRatio="none">
+      <path d="M-20 240 Q 320 150 700 210 T 1400 180 T 1900 220" stroke="rgba(157,195,245,.14)" stroke-width="3" stroke-dasharray="14 12" fill="none"/>
+      <path d="M-20 80 Q 420 160 900 90 T 1900 110" stroke="rgba(91,194,54,.10)" stroke-width="3" stroke-dasharray="10 12" fill="none"/>
+      <circle cx="700" cy="210" r="7" fill="rgba(91,194,54,.35)"/>
+      <circle cx="1400" cy="180" r="7" fill="rgba(47,128,237,.4)"/>
+      <circle cx="420" cy="140" r="5" fill="rgba(157,195,245,.3)"/>
+    </svg>
+    <div class="glow"></div>
     <div class="zp">
       <img src="assets/logo-mark.png">
       <div>
@@ -160,43 +209,66 @@ body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff
     </div>
     <div class="mid">
       <h2>One Card. <span>Multiple Offers.</span></h2>
-      <p>Discover exclusive offers from local businesses in your neighborhood. Scan, explore and redeem your favorite promotions, all in one place.</p>
+      <p>Discover exclusive offers from trusted local businesses in your neighborhood. Scan, explore and redeem your favorites, all in one place.</p>
+      <div class="chips">
+        <div class="bchip"><b>8</b> trusted local businesses</div>
+        <div class="bchip"><b>Exclusive</b> neighborhood savings</div>
+        <div class="bchip"><b>New</b> offers every month</div>
+      </div>
     </div>
     <div class="qr">
-      <div class="box"><img src="assets/qr-thezippilot.png"></div>
-      <div class="cta">SCAN TO VIEW <b>ALL OFFERS</b></div>
+      <div class="qrbox"><div class="tick tl"></div><div class="tick br"></div><img src="assets/qr-thezippilot.png"></div>
+      <div class="cta">SCAN TO VIEW <b>ALL OFFERS</b><div class="arr">&#8599;</div></div>
     </div>
   </div>
   <div class="adrow">
-    <div class="ad grc">
+    <div class="ad grc2">
+      <img class="bleed" src="assets/mkph_house.png">
+      <div class="scrim"></div>
       <div class="plate"><img src="assets/grc.png"></div>
-      <img class="photo ph" src="assets/mkph_house.png">
-      <div class="off serif"><b>FREE</b> Home-Value Report</div>
-      <div class="sub">Know exactly what your home is worth.</div>
-      <div class="ct">(305) 555-0170 &middot; GETREADYCLOSE.COM</div>
+      <div class="in">
+        <div class="kick">HOME FINANCING MADE SIMPLE</div>
+        <div class="off">$1,000</div>
+        <div class="what">LOAN CLOSING CREDIT</div>
+        <ul><li><b>&#10003;</b> Home purchases</li><li><b>&#10003;</b> Refinancing</li><li><b>&#10003;</b> Investment properties</li></ul>
+      </div>
+      <div class="ft">(305) 555-0170 &middot; GETREADYCLOSE.COM</div>
     </div>
-    <div class="ad javis">
+    <div class="ad ihb">
+      <img class="bleed" src="assets/v2_gym.png">
+      <div class="scrim"></div>
+      <div class="lock">
+        <svg class="bb" viewBox="0 0 170 26"><rect x="0" y="4" width="14" height="18" rx="3" fill="#fff"/><rect x="18" y="0" width="10" height="26" rx="2" fill="#fff"/><rect x="30" y="11" width="110" height="5" rx="2.5" fill="#fff"/><rect x="142" y="0" width="10" height="26" rx="2" fill="#fff"/><rect x="156" y="4" width="14" height="18" rx="3" fill="#fff"/></svg>
+        <div class="n">IN HANDSOME</div>
+        <div class="s">BARBELL</div>
+      </div>
+      <div class="in">
+        <div class="kick">NEW MEMBER OFFER</div>
+        <div class="off">$0</div>
+        <div class="what">ENROLLMENT</div>
+        <div class="plus">+ 1 free training session</div>
+        <ul><li><b>&#10003;</b> Strength training &middot; Group classes &middot; Nutrition coaching</li></ul>
+      </div>
+      <div class="ft">(305) 555-0190 &middot; FIRST SESSION FREE</div>
+    </div>
+    <div class="ad inn">
+      <div class="grid"></div>
+      <div class="plate"><img src="assets/innovat3.png"></div>
+      <div class="kick">BUSINESS GROWTH PACK</div>
+      <div class="off">20% OFF</div>
+      <ul><li><b>&#9656;</b> Automation &amp; workflows</li><li><b>&#9656;</b> CRM &amp; lead nurture</li><li><b>&#9656;</b> Marketing campaigns</li></ul>
+      <div class="ct">Free growth consultation</div>
+    </div>
+    <div class="ad jav">
+      <div class="top"></div>
       <img class="lg" src="assets/javis-insurance.png">
-      <div class="off">FREE POLICY<br>REVIEW</div>
+      <div class="kick">PROTECT WHAT MATTERS MOST</div>
+      <div class="off">FREE</div>
+      <div class="what">POLICY REVIEW</div>
       <div class="plus">+ bundle quote</div>
       <div class="chips"><span class="chip">AUTO</span><span class="chip">HOME</span><span class="chip">COMMERCIAL</span><span class="chip">HEALTH</span></div>
       <div class="esp">Hablamos Espa&ntilde;ol</div>
       <div class="ft">(305) 555-0183 &middot; javisinsurance.com</div>
-    </div>
-    <div class="ad inn">
-      <div class="plate"><img src="assets/innovat3.png"></div>
-      <div class="pack">BUSINESS GROWTH PACK</div>
-      <div class="off">20% OFF</div>
-      <ul><li><b>&#9656;</b> Automation &amp; Workflows</li><li><b>&#9656;</b> CRM &amp; Lead Nurture</li><li><b>&#9656;</b> Marketing Campaigns</li></ul>
-      <div class="ct">Free growth consultation</div>
-    </div>
-    <div class="ad avenix">
-      <div class="gbar"></div>
-      <img class="lg" src="assets/avenix.png">
-      <div class="off">FREE <em>AI Readiness</em><br>Audit</div>
-      <div class="sub">See where AI saves your business hours every single week.</div>
-      <ul><li><b>&#10003;</b> Workflow automation</li><li><b>&#10003;</b> AI assistants &amp; chat</li><li><b>&#10003;</b> Smart reporting</li></ul>
-      <div class="ct">BOOK YOUR FREE AUDIT &#8594;</div>
     </div>
   </div>
 </div>

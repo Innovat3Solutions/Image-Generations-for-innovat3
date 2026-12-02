@@ -128,7 +128,7 @@ Wien Energie homage: a poodle caught paws-up in a motion-sensor spotlight at nig
 actual printed card (card_front design) composited at its feet at true postcard size via nano-banana-2/edit, open mailbox behind. "Caught red-pawed. 16 local deals on
 one card. People get protective." Tiny copy bottom left in the dark zone, logo bottom right.
 
-## Full card + mailbox product mockup (card_full.html, mockup_mailbox.html)
+## Full card + mailbox product mockup (card_full.html, mockup_mailbox.html) — v2 design-focused
 
 card_full.html is the complete 12x10 landscape mailer (8 full slots + central banner),
 built to the media-kit spec: top/bottom rows of four 3"x4" ads, 12"x2" ZipPilot banner
@@ -141,3 +141,15 @@ placeholder to verify. mockup_mailbox.html composites the card render over the A
 mailbox scene (text-free) and adds the slot-size legend strip (half/full/double)
 outside the photo, per the spec. Render via scratch render_cardfull.js + render_mock.js
 (1800x1500@2x and 3000x2000).
+
+### v2 lineup (design-focused)
+
+Top: Estrella Medical ($59/mo community plan, photo-top), Best Vision Eye Care (50% off
+exam, teal clinical), Ruiz Legal (gold-framed ivory serif, real logo, free 30-min
+consultation per site data), Best Vision Accounting ($99 tax prep, navy fintech).
+Bottom: GRC Lending ($1,000 closing credit, full-bleed home photo), In Handsome Barbell
+($0 enrollment, dark iron full-bleed), Innovat3 (20% growth pack, green tech), Javi's
+(free policy review, classic white). Banner: route-motif SVG, value chips, bracketed QR.
+Best Vision (both) and In Handsome Barbell have no logo files on the site - their lockups
+are crisp typographic placeholders built to be swapped for real logo files. Phones for
+those three are 555 placeholders; all other contact data comes from the site dataset.
