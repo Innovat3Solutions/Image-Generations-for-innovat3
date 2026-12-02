@@ -1,0 +1,11 @@
+{
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai (MCP)",
+  "prompt": "Text swap on the approved $1,000 tile base (uploaded to fal CDN): replace hero with small white letterspaced 'CLOSE IN AS FEW AS' above huge white '21 DAYS', replace gold label with 'FROM APPLICATION TO KEYS'. Everything else unchanged: golden hour Florida home full bleed, dark scrim, GRC logo on white plate, gold kicker 'HOME FINANCING MADE SIMPLE', proof points 'Home purchases / Refinancing / Investment properties', gold bar '(305) 555-0170 / GETREADYCLOSE.COM'. Safe areas re-verified by pixel measurement; resized to exactly 1800x2400 with 600 DPI metadata (3x4 in).",
+  "refs": ["refs/grc_logo_color.png", "prior tile grc_tile01_closing_credit (base image)"],
+  "params": { "aspect": "3:4", "resolution": "2K", "final_px": "1800x2400", "dpi": 600 },
+  "cost_usd": 0.08,
+  "project": "get-ready-close",
+  "concept": "Tile 01 v2 - Close In As Few As 21 Days (3x4 in shared mailer slot)",
+  "created": "2026-12-02T19:14:18Z"
+}
