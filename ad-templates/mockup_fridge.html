@@ -1,0 +1,18 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;padding:0;box-sizing:border-box;}
+body{width:3000px;height:2000px;overflow:hidden;position:relative;background:#000;}
+.bg{position:absolute;inset:0;width:3000px;height:2000px;object-fit:cover;}
+.cardwrap{position:absolute;left:890px;top:330px;transform:rotate(1.2deg);transform-origin:center;}
+.cardwrap img.card{width:1400px;display:block;border-radius:6px;box-shadow:0 16px 40px rgba(10,20,35,.38), 0 5px 12px rgba(10,20,35,.3);}
+.cardwrap::after{content:"";position:absolute;inset:0;border-radius:6px;background:linear-gradient(105deg,rgba(255,255,255,0) 55%,rgba(255,244,230,.10) 78%,rgba(255,244,230,.16) 100%);pointer-events:none;}
+.mag{position:absolute;width:52px;height:52px;border-radius:50%;box-shadow:0 6px 14px rgba(0,0,0,.35), inset -6px -8px 14px rgba(0,0,0,.25), inset 5px 6px 10px rgba(255,255,255,.45);}
+.mag.g{background:radial-gradient(circle at 34% 30%,#7CD64E,#3E9A1E);top:-22px;left:150px;}
+.mag.n{background:radial-gradient(circle at 34% 30%,#3D6CB0,#0A1E3C);top:-18px;right:170px;}
+</style></head><body>
+<img class="bg" src="assets/bg_fridge_wide.png">
+<div class="cardwrap">
+  <img class="card" src="assets/card_full.png">
+  <div class="mag g"></div>
+  <div class="mag n"></div>
+</div>
+</body></html>

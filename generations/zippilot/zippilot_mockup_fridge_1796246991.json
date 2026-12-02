@@ -1,0 +1,16 @@
+{
+  "model": "html composition (fridge scene) + chromium screenshot",
+  "provider": "local render (playwright); scene: fal-ai/nano-banana-2 @2K 3:2, text-free; card composited flat with CSS magnets and warm-light overlay",
+  "prompt": "Rendered from ad-templates/mockup_fridge.html (uses assets/card_full.png and assets/bg_fridge_wide.png).",
+  "refs": [
+    "ad-templates/assets/card_full.png",
+    "ad-templates/assets/bg_fridge_wide.png"
+  ],
+  "params": {
+    "width": 3000,
+    "height": 2000
+  },
+  "cost_usd": 0,
+  "project": "zippilot",
+  "created": "2026-12-02T21:29:51Z"
+}

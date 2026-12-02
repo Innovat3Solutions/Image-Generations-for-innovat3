@@ -161,3 +161,9 @@ render, then clipped foreground copies of the same photo (mailbox mouth band + o
 door polygons) layered back on top so the card tucks behind the rim with envelopes in
 front. No placement legend. Tune .cardwrap left/top/width/rotation and the two
 clip-path polygons to reposition.
+
+## Fridge scene (mockup_fridge.html)
+
+Premium kitchen scene: the full card magneted flat on an integrated stainless fridge
+door (text-free generated scene), two CSS brand-color magnets, soft shadow, and a warm
+light-sweep overlay matching the scene's window light. Card fully visible, no occlusion.
