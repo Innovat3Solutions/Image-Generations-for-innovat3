@@ -1,0 +1,13 @@
+{
+  "concept": "ZipPilot-style shared postcard AD 3: 3x4 in full-slot tile, understated luxury consultation offer (estate planning / real estate brief)",
+  "model": "fal-ai/nano-banana-2/edit",
+  "provider": "fal.ai (MCP)",
+  "prompt": "Ivory tile, thin gold keyline frame with classical corners, RL logo faithful (gold monogram + navy wordmark), gold rule, COMPLIMENTARY kicker, hero '30-Minute Legal Consultation' with italic Legal, proof points 'Estate Planning / Wills & Trusts / Real Estate Law', navy contact bar '(305) 555-0136 - ruizlegal.com'. No QR, no coupon borders, exact spelling.",
+  "refs": ["refs/ruiz_legal_logo_dark.png"],
+  "params": {"aspect_ratio": "3:4", "resolution": "4K"},
+  "post": "White rounded-corner backing flood-filled to cream #F7F3EA at all four corners (spec requires square edge-to-edge); 1800x2400 print PNG derived from this master (resize 1792x2400 + 4px seamless cream extent).",
+  "cost_usd": 0.17,
+  "project": "ruiz-legal",
+  "created": "2026-12-02",
+  "note": "Draft run at 2K rendered the wordmark gold (spec violation, superseded); master corrected to navy wordmark per the real logo file."
+}
