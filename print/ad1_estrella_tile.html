@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>AD 1 — Estrella Medical Center — 3x4in print tile</title>
+<title>AD 1 — Estrella Weight Loss Program — 3x4in print tile</title>
 <style>
   @font-face { font-family:'Archivo'; font-weight:500; src:url('assets/archivo_500.ttf') format('truetype'); }
   @font-face { font-family:'Archivo'; font-weight:600; src:url('assets/archivo_600.ttf') format('truetype'); }
@@ -28,10 +28,10 @@
 
   /* ---- ambient star devices ---- */
   .spark{ position:absolute; }
-  .s1{ width:26px; left:96px;  top:330px; opacity:.85; }
-  .s2{ width:16px; right:104px; top:270px; opacity:.6; }
-  .s3{ width:20px; right:84px;  top:452px; opacity:.8; }
-  .s4{ width:14px; left:132px;  top:468px; opacity:.55; }
+  .s1{ width:26px; left:96px;  top:340px; opacity:.85; }
+  .s2{ width:16px; right:104px; top:280px; opacity:.6; }
+  .s3{ width:20px; right:84px;  top:470px; opacity:.8; }
+  .s4{ width:14px; left:132px;  top:490px; opacity:.55; }
 
   .content{
     position:relative; z-index:2; width:100%; height:100%;
@@ -39,7 +39,7 @@
     padding:56px 60px 0;  /* 60px side safe area */
   }
 
-  /* ---- logo on white plate (logo is dark-on-light artwork) ---- */
+  /* ---- logo on white plate ---- */
   .logo-plate{
     background:#FFFFFF; border-radius:18px;
     padding:20px 38px 17px;
@@ -53,68 +53,81 @@
     display:flex; align-items:center; gap:13px;
     border:1px solid rgba(255,255,255,.30);
     background:rgba(255,255,255,.08);
-    border-radius:999px; padding:13px 30px;
+    border-radius:999px; padding:14px 30px;
   }
-  .pill svg{ width:15px; height:15px; }
+  .pill svg{ width:16px; height:16px; }
   .pill span{
-    font-size:15px; font-weight:700; letter-spacing:.30em; text-indent:.30em;
+    font-size:17px; font-weight:700; letter-spacing:.24em; text-indent:.24em;
     color:#F3EDDF;
   }
 
   /* ---- hero price ---- */
   .hero{
-    margin-top:14px;
+    margin-top:22px;
     display:flex; align-items:baseline; line-height:.9; white-space:nowrap;
     color:#FFFFFF;
   }
   .hero .usd{
-    font-size:224px; font-weight:800; letter-spacing:-0.025em;
-    text-shadow:0 0 60px rgba(240,197,110,.28);
+    font-size:196px; font-weight:800; letter-spacing:-0.03em;
+    text-shadow:0 0 60px rgba(240,197,110,.30);
   }
   .hero .per{
-    font-size:56px; font-weight:800; margin-left:10px; letter-spacing:.015em;
+    font-size:54px; font-weight:800; margin-left:10px; letter-spacing:.015em;
     background:linear-gradient(180deg, var(--gold-light), var(--gold));
     -webkit-background-clip:text; background-clip:text; color:transparent;
   }
 
-  /* ---- glass benefit chips ---- */
-  .benefits{ margin-top:26px; width:100%; display:flex; flex-direction:column; gap:14px; }
-  .chip{
-    display:flex; align-items:center; gap:17px;
-    background:rgba(255,255,255,.07);
-    border:1px solid rgba(255,255,255,.17);
-    border-radius:15px; padding:16px 26px;
+  /* ---- consultation line ---- */
+  .consult{
+    margin-top:26px;
+    display:flex; align-items:center; gap:20px;
+    font-size:38px; font-weight:700; color:#F6F3EC; letter-spacing:.015em;
+    white-space:nowrap;
   }
-  .chip svg{ width:17px; height:17px; flex:none; }
-  .chip span{ font-size:24px; font-weight:600; color:#F6F3EC; letter-spacing:.015em; }
+  .consult::before,.consult::after{
+    content:''; width:44px; height:2px; background:var(--gold); opacity:.75;
+  }
 
-  /* ---- real clinic photo, navy duotone, blends up into the card ---- */
+  /* ---- CTA button ---- */
+  .cta{
+    margin-top:40px;
+    background:linear-gradient(180deg, var(--gold-light), #D99A2B);
+    border-radius:999px; padding:26px 64px;
+    box-shadow:0 12px 40px rgba(227,166,60,.35);
+    display:flex; align-items:center; gap:16px;
+  }
+  .cta span{
+    font-size:33px; font-weight:800; color:#122A50; letter-spacing:.02em;
+    white-space:nowrap;
+  }
+  .cta svg{ width:20px; height:20px; margin-top:2px; }
+
+  /* ---- real clinic photo, navy duotone ---- */
   .photo-strip{
-    position:absolute; left:0; right:0; bottom:132px; height:240px;
+    position:absolute; left:0; right:0; bottom:132px; height:300px;
     overflow:hidden; z-index:1;
   }
   .photo-strip img{
     width:100%; height:130%; object-fit:cover; object-position:50% 42%;
     filter:grayscale(1) brightness(1.05) contrast(1.02);
   }
-  .photo-strip .tint{
-    position:absolute; inset:0;
-    background:
-      linear-gradient(180deg, #0F2C58 0%, rgba(15,44,88,.42) 55%, rgba(12,36,71,.30) 100%);
-  }
   .photo-strip .tone{
     position:absolute; inset:0; background:#17386B; mix-blend-mode:color;
+  }
+  .photo-strip .tint{
+    position:absolute; inset:0;
+    background:linear-gradient(180deg, #0F2C58 0%, rgba(15,44,88,.42) 55%, rgba(12,36,71,.30) 100%);
   }
 
   /* ---- gold contact band ---- */
   .gold-band{
     position:absolute; left:0; right:0; bottom:0; height:132px; z-index:3;
     background:linear-gradient(90deg, #C98F26 0%, var(--gold-light) 48%, #C98F26 100%);
-    display:flex; align-items:center; justify-content:center; gap:18px;
+    display:flex; align-items:center; justify-content:center; gap:20px;
     padding-bottom:24px; /* keeps descenders >=60px from trim edge */
   }
-  .gold-band p{ color:#122A50; font-size:27px; font-weight:800; letter-spacing:.022em; }
-  .gold-band svg{ width:14px; height:14px; margin-top:2px; }
+  .gold-band p{ color:#122A50; font-size:31px; font-weight:800; letter-spacing:.02em; }
+  .gold-band svg{ width:15px; height:15px; margin-top:2px; }
 </style>
 </head>
 <body>
@@ -137,31 +150,23 @@
 
     <div class="pill">
       <svg viewBox="0 0 100 100"><path fill="#F0C56E" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
-      <span>COMMUNITY HEALTH PLAN</span>
+      <span>MEDICAL WEIGHT LOSS PROGRAM</span>
     </div>
 
-    <div class="hero"><span class="usd">$59</span><span class="per">/MO</span></div>
+    <div class="hero"><span class="usd">$199</span><span class="per">/MO</span></div>
 
-    <div class="benefits">
-      <div class="chip">
-        <svg viewBox="0 0 100 100"><path fill="#E3A63C" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
-        <span>Primary care access 24/7</span>
-      </div>
-      <div class="chip">
-        <svg viewBox="0 0 100 100"><path fill="#E3A63C" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
-        <span>Specialists in under a week</span>
-      </div>
-      <div class="chip">
-        <svg viewBox="0 0 100 100"><path fill="#E3A63C" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
-        <span>Multiple convenient locations</span>
-      </div>
+    <div class="consult">Consultation included</div>
+
+    <div class="cta">
+      <span>Scan the QR code</span>
+      <svg viewBox="0 0 100 100"><path fill="#122A50" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
     </div>
   </div>
 
   <div class="gold-band">
-    <p>(305) 555-0159</p>
+    <p>305.217.7553</p>
     <svg viewBox="0 0 100 100"><path fill="#17386B" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
-    <p>estrellamedspa.com</p>
+    <p>EstrellaWellness.com</p>
   </div>
 
 </body>
