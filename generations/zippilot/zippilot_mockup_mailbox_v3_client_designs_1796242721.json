@@ -1,0 +1,15 @@
+{
+  "model": "html composition v3 (client-supplied tile designs) + chromium screenshot",
+  "provider": "local render (playwright); eight externally designed tiles placed unmodified; ZipPilot banner + real QR from template",
+  "prompt": "Rendered from ad-templates/card_full.html (tiles in assets/tiles/) + mockup_mailbox.html.",
+  "refs": [
+    "ad-templates/assets/tiles"
+  ],
+  "params": {
+    "width": 3000,
+    "height": 2000
+  },
+  "cost_usd": 0,
+  "project": "zippilot",
+  "created": "2026-12-02T20:18:41Z"
+}

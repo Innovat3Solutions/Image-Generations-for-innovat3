@@ -7,116 +7,9 @@
 body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff;}
 .card{width:1800px;height:1500px;display:grid;grid-template-rows:600px 300px 600px;}
 .adrow{display:grid;grid-template-columns:repeat(4,450px);}
-.ad{position:relative;overflow:hidden;}
-.ad+.ad{border-left:1px solid rgba(10,30,60,.14);}
-.serif{font-family:'DejaVu Serif',Georgia,serif;}
-.kick{font-weight:700;letter-spacing:3px;}
-.bleed{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
-
-/* ESTRELLA — warm clinical light */
-.est{background:#FDF8F2;text-align:center;}
-.est .ph{position:absolute;top:0;left:0;right:0;height:260px;object-fit:cover;width:100%;}
-.est .fade{position:absolute;top:170px;left:0;right:0;height:92px;background:linear-gradient(180deg,rgba(253,248,242,0),#FDF8F2);}
-.est .in{position:absolute;top:262px;left:0;right:0;}
-.est img.lg{height:56px;}
-.est .kick{font-size:15px;color:#B0486B;margin-top:16px;}
-.est .off{font-size:96px;font-weight:800;color:#0A1E3C;line-height:.95;letter-spacing:-3px;margin-top:6px;}
-.est .off span{font-size:30px;font-weight:700;color:#B0486B;letter-spacing:0;}
-.est ul{list-style:none;margin-top:16px;font-size:17.5px;color:#6B5560;font-weight:600;line-height:1.75;}
-.est ul b{color:#B0486B;}
-.est .ft{position:absolute;bottom:0;left:0;right:0;background:#B0486B;color:#fff;font-weight:700;font-size:21px;padding:13px;}
-.est .ft b{font-weight:800;}
-
-/* BEST VISION EYE CARE — fresh white/teal */
-.bve{background:#fff;text-align:center;}
-.bve .lock{margin-top:24px;}
-.bve .lock .n{font-size:40px;font-weight:800;color:#0B63B8;letter-spacing:-1px;line-height:1;}
-.bve .lock .swoosh{width:150px;height:10px;margin:4px auto 0;}
-.bve .lock .s{font-size:16px;font-weight:700;letter-spacing:6px;color:#0FA3A3;margin-top:6px;}
-.bve .ph{display:block;width:100%;height:200px;object-fit:cover;margin-top:18px;}
-.bve .kick{font-size:15px;color:#0A1E3C;margin-top:18px;}
-.bve .off{font-size:86px;font-weight:800;color:#0FA3A3;line-height:1;letter-spacing:-2px;}
-.bve ul{list-style:none;margin-top:12px;font-size:17.5px;color:#48626E;font-weight:600;line-height:1.7;}
-.bve ul b{color:#0FA3A3;}
-.bve .ft{position:absolute;bottom:0;left:0;right:0;background:#0FA3A3;color:#fff;font-weight:700;font-size:18.5px;padding:14px 6px;white-space:nowrap;}
-
-/* RUIZ LEGAL — ivory luxury serif */
-.ruiz{background:#F6F1E6;text-align:center;}
-.ruiz .frame{position:absolute;inset:16px;border:2px solid #C9A227;pointer-events:none;}
-.ruiz img.lg{height:92px;margin-top:52px;}
-.ruiz .rule{width:70px;height:2px;background:#C9A227;margin:26px auto;}
-.ruiz .kick{font-size:17px;color:#C9A227;letter-spacing:5px;}
-.ruiz .off{font-size:40px;font-weight:700;color:#0F2740;line-height:1.14;margin-top:10px;padding:0 34px;}
-.ruiz ul{list-style:none;margin-top:26px;font-size:20px;color:#5A5243;font-weight:500;line-height:2.0;}
-.ruiz ul b{color:#C9A227;font-size:14px;vertical-align:2px;}
-.ruiz .ft{position:absolute;bottom:34px;left:0;right:0;font-weight:700;font-size:21px;color:#0F2740;}
-
-/* BEST VISION ACCOUNTING — deep navy fintech */
-.bva{background:linear-gradient(180deg,#0A1E3C,#0D2650);text-align:center;color:#fff;}
-.bva .lock{margin-top:26px;display:flex;align-items:center;justify-content:center;gap:14px;}
-.bva .mono{width:64px;height:64px;border-radius:50%;background:#fff;color:#0A1E3C;font-weight:800;font-size:28px;display:flex;align-items:center;justify-content:center;font-family:'DejaVu Serif',Georgia,serif;}
-.bva .lt{text-align:left;}
-.bva .lt .n{font-size:27px;font-weight:800;line-height:1;}
-.bva .lt .s{font-size:14px;font-weight:700;letter-spacing:4px;color:#7FB5FF;margin-top:4px;}
-.bva .ph{display:block;width:100%;height:188px;object-fit:cover;margin-top:20px;filter:saturate(.85);}
-.bva .kick{font-size:15px;color:#7FB5FF;margin-top:18px;}
-.bva .off{font-size:98px;font-weight:800;line-height:1;letter-spacing:-3px;}
-.bva ul{list-style:none;margin-top:12px;font-size:17.5px;color:#C9DCF5;font-weight:600;line-height:1.7;}
-.bva ul b{color:#5BC236;}
-.bva .ft{position:absolute;bottom:0;left:0;right:0;background:#2F80ED;color:#fff;font-weight:700;font-size:21px;padding:13px;}
-
-/* GRC LENDING — cinematic full-bleed */
-.grc2{color:#fff;text-align:left;}
-.grc2 .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(6,12,22,.55) 0%,rgba(6,12,22,.28) 34%,rgba(6,12,22,.86) 66%,rgba(6,12,22,.96) 100%);}
-.grc2 .plate{position:absolute;top:24px;left:24px;background:#fff;border-radius:8px;padding:10px 16px;}
-.grc2 .plate img{height:44px;display:block;}
-.grc2 .in{position:absolute;left:30px;right:30px;bottom:66px;}
-.grc2 .kick{font-size:14px;color:#E3C568;}
-.grc2 .off{font-size:92px;font-weight:800;line-height:1;letter-spacing:-3px;margin-top:8px;}
-.grc2 .what{font-size:27px;font-weight:800;color:#E3C568;letter-spacing:1px;margin-top:2px;}
-.grc2 ul{list-style:none;margin-top:14px;font-size:17.5px;font-weight:600;color:#E8EDF5;line-height:1.65;}
-.grc2 ul b{color:#E3C568;}
-.grc2 .ft{position:absolute;bottom:0;left:0;right:0;background:rgba(6,12,22,.92);border-top:1px solid rgba(227,197,104,.5);color:#fff;font-weight:700;font-size:19.5px;padding:13px 0;text-align:center;}
-
-/* IN HANDSOME BARBELL — dark iron */
-.ihb{color:#fff;text-align:center;}
-.ihb .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,8,10,.82) 0%,rgba(8,8,10,.35) 38%,rgba(8,8,10,.9) 72%,rgba(8,8,10,.97) 100%);}
-.ihb .lock{position:absolute;top:26px;left:0;right:0;}
-.ihb .bb{width:170px;height:26px;margin:0 auto;}
-.ihb .n{font-size:30px;font-weight:800;letter-spacing:2px;margin-top:10px;}
-.ihb .s{font-size:15px;font-weight:700;letter-spacing:8px;color:#E53935;margin-top:4px;}
-.ihb .in{position:absolute;left:24px;right:24px;bottom:64px;}
-.ihb .kick{font-size:14.5px;color:#E53935;}
-.ihb .off{font-size:112px;font-weight:800;line-height:.95;letter-spacing:-4px;}
-.ihb .what{font-size:28px;font-weight:800;letter-spacing:3px;color:#E53935;}
-.ihb .plus{font-size:19px;font-weight:600;color:#E8E8E8;margin-top:8px;}
-.ihb ul{list-style:none;margin-top:12px;font-size:17px;font-weight:600;color:#D9D9D9;line-height:1.6;}
-.ihb ul b{color:#E53935;}
-.ihb .ft{position:absolute;bottom:0;left:0;right:0;background:#B71C1C;color:#fff;font-weight:800;font-size:21px;padding:13px;}
-
-/* INNOVAT3 — dark tech green */
-.inn{background:radial-gradient(ellipse 430px 320px at 50% -40px,#14270F,#0A0E0F 72%);text-align:center;color:#fff;}
-.inn .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(124,227,44,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(124,227,44,.06) 1px,transparent 1px);background-size:44px 44px;}
-.inn .plate{position:relative;background:#fff;margin:28px 56px 0;border-radius:10px;padding:15px 12px;}
-.inn .plate img{height:50px;}
-.inn .kick{position:relative;font-size:15.5px;color:#DFE8DA;margin-top:26px;letter-spacing:4px;}
-.inn .off{position:relative;font-size:96px;font-weight:800;color:#7CE32C;line-height:1;letter-spacing:-3px;margin-top:4px;text-shadow:0 0 44px rgba(124,227,44,.35);}
-.inn ul{position:relative;list-style:none;margin-top:20px;font-size:19.5px;font-weight:600;color:#C9D4C2;line-height:1.85;}
-.inn ul b{color:#7CE32C;}
-.inn .ct{position:relative;font-size:19.5px;font-weight:700;color:#fff;margin-top:20px;border:2px solid #7CE32C;display:inline-block;border-radius:999px;padding:10px 28px;}
-
-/* JAVIS — white classic */
-.jav{background:#fff;text-align:center;}
-.jav .top{height:10px;background:linear-gradient(90deg,#0A1E3C 50%,#C62828 50%);}
-.jav img.lg{height:104px;margin-top:20px;}
-.jav .kick{font-size:14.5px;color:#0A1E3C;margin-top:16px;}
-.jav .off{font-size:84px;font-weight:800;color:#C62828;line-height:.95;letter-spacing:-2px;margin-top:4px;}
-.jav .what{font-size:30px;font-weight:800;color:#0A1E3C;letter-spacing:1px;}
-.jav .plus{font-size:21px;font-weight:700;color:#C62828;font-style:italic;margin-top:6px;}
-.jav .chips{display:flex;justify-content:center;gap:9px;margin-top:18px;}
-.jav .chip{background:#0A1E3C;color:#fff;font-weight:700;font-size:14.5px;border-radius:999px;padding:8px 15px;}
-.jav .esp{font-size:18px;color:#5B7194;font-weight:600;font-style:italic;margin-top:14px;}
-.jav .ft{position:absolute;bottom:0;left:0;right:0;background:#0A1E3C;color:#fff;font-weight:700;font-size:20px;padding:13px;}
+.tile{width:450px;height:600px;object-fit:cover;object-position:center;display:block;}
+.adrow .cell{position:relative;}
+.adrow .cell+.cell{border-left:1px solid rgba(10,30,60,.18);}
 
 /* BANNER — fully branded */
 .banner{position:relative;background:linear-gradient(100deg,#07162C 0%,#0E2A52 46%,#0A1E3C 100%);display:flex;align-items:center;padding:0 44px;gap:40px;color:#fff;overflow:hidden;border-top:4px solid #2F80ED;border-bottom:4px solid #2F80ED;}
@@ -147,48 +40,10 @@ body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff
 </style></head><body>
 <div class="card">
   <div class="adrow">
-    <div class="ad est">
-      <img class="ph" src="assets/v2_med.png"><div class="fade"></div>
-      <div class="in">
-        <img class="lg" src="assets/estrella.png">
-        <div class="kick">COMMUNITY HEALTH PLAN</div>
-        <div class="off">$59<span>/MO</span></div>
-        <ul><li><b>&#10003;</b> Primary care access 24/7</li><li><b>&#10003;</b> Specialists in under a week</li><li><b>&#10003;</b> Multiple convenient locations</li></ul>
-      </div>
-      <div class="ft">(305) 555-0159 &middot; <b>estrellamedspa.com</b></div>
-    </div>
-    <div class="ad bve">
-      <div class="lock">
-        <div class="n">Best Vision</div>
-        <svg class="swoosh" viewBox="0 0 150 10"><path d="M2 8 Q75 -4 148 6" stroke="#0FA3A3" stroke-width="4" fill="none" stroke-linecap="round"/></svg>
-        <div class="s">EYE CARE</div>
-      </div>
-      <img class="ph" src="assets/v2_eye.png">
-      <div class="kick">COMPLETE EYE EXAM</div>
-      <div class="off">50% OFF</div>
-      <ul><li><b>&#10003;</b> Comprehensive exam</li><li><b>&#10003;</b> Vision screening</li><li><b>&#10003;</b> Prescription update</li></ul>
-      <div class="ft">(305) 555-0145 &middot; Schedule your exam today</div>
-    </div>
-    <div class="ad ruiz">
-      <div class="frame"></div>
-      <img class="lg" src="assets/ruiz-legal.png">
-      <div class="rule"></div>
-      <div class="kick serif">COMPLIMENTARY</div>
-      <div class="off serif">30-Minute Legal<br>Consultation</div>
-      <ul class="serif"><li><b>&#9670;</b> Estate Planning</li><li><b>&#9670;</b> Wills &amp; Trusts</li><li><b>&#9670;</b> Real Estate Law</li></ul>
-      <div class="ft">(305) 555-0136 &middot; ruizlegal.com</div>
-    </div>
-    <div class="ad bva">
-      <div class="lock">
-        <div class="mono">BA</div>
-        <div class="lt"><div class="n">Best Vision</div><div class="s">ACCOUNTING</div></div>
-      </div>
-      <img class="ph" src="assets/v2_acct.png">
-      <div class="kick">TAX PREP SPECIAL</div>
-      <div class="off">$99</div>
-      <ul><li><b>&#10003;</b> Individual &amp; business returns</li><li><b>&#10003;</b> IRS support</li><li><b>&#10003;</b> Year-round advisory</li></ul>
-      <div class="ft">(305) 555-0146 &middot; Book your tax review</div>
-    </div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_estrella.webp"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_ruiz.webp"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_bveye.webp"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_bva.webp"></div>
   </div>
   <div class="banner">
     <svg class="motif" viewBox="0 0 1800 300" preserveAspectRatio="none">
@@ -222,54 +77,10 @@ body{width:1800px;height:1500px;font-family:'Poppins',sans-serif;background:#fff
     </div>
   </div>
   <div class="adrow">
-    <div class="ad grc2">
-      <img class="bleed" src="assets/mkph_house.png">
-      <div class="scrim"></div>
-      <div class="plate"><img src="assets/grc.png"></div>
-      <div class="in">
-        <div class="kick">HOME FINANCING MADE SIMPLE</div>
-        <div class="off">$1,000</div>
-        <div class="what">LOAN CLOSING CREDIT</div>
-        <ul><li><b>&#10003;</b> Home purchases</li><li><b>&#10003;</b> Refinancing</li><li><b>&#10003;</b> Investment properties</li></ul>
-      </div>
-      <div class="ft">(305) 555-0170 &middot; GETREADYCLOSE.COM</div>
-    </div>
-    <div class="ad ihb">
-      <img class="bleed" src="assets/v2_gym.png">
-      <div class="scrim"></div>
-      <div class="lock">
-        <svg class="bb" viewBox="0 0 170 26"><rect x="0" y="4" width="14" height="18" rx="3" fill="#fff"/><rect x="18" y="0" width="10" height="26" rx="2" fill="#fff"/><rect x="30" y="11" width="110" height="5" rx="2.5" fill="#fff"/><rect x="142" y="0" width="10" height="26" rx="2" fill="#fff"/><rect x="156" y="4" width="14" height="18" rx="3" fill="#fff"/></svg>
-        <div class="n">IN HANDSOME</div>
-        <div class="s">BARBELL</div>
-      </div>
-      <div class="in">
-        <div class="kick">NEW MEMBER OFFER</div>
-        <div class="off">$0</div>
-        <div class="what">ENROLLMENT</div>
-        <div class="plus">+ 1 free training session</div>
-        <ul><li><b>&#10003;</b> Strength training &middot; Group classes &middot; Nutrition coaching</li></ul>
-      </div>
-      <div class="ft">(305) 555-0190 &middot; FIRST SESSION FREE</div>
-    </div>
-    <div class="ad inn">
-      <div class="grid"></div>
-      <div class="plate"><img src="assets/innovat3.png"></div>
-      <div class="kick">BUSINESS GROWTH PACK</div>
-      <div class="off">20% OFF</div>
-      <ul><li><b>&#9656;</b> Automation &amp; workflows</li><li><b>&#9656;</b> CRM &amp; lead nurture</li><li><b>&#9656;</b> Marketing campaigns</li></ul>
-      <div class="ct">Free growth consultation</div>
-    </div>
-    <div class="ad jav">
-      <div class="top"></div>
-      <img class="lg" src="assets/javis-insurance.png">
-      <div class="kick">PROTECT WHAT MATTERS MOST</div>
-      <div class="off">FREE</div>
-      <div class="what">POLICY REVIEW</div>
-      <div class="plus">+ bundle quote</div>
-      <div class="chips"><span class="chip">AUTO</span><span class="chip">HOME</span><span class="chip">COMMERCIAL</span><span class="chip">HEALTH</span></div>
-      <div class="esp">Hablamos Espa&ntilde;ol</div>
-      <div class="ft">(305) 555-0183 &middot; javisinsurance.com</div>
-    </div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_innovat3.jpg"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_barbell.webp"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_javis.webp"></div>
+    <div class="cell"><img class="tile" src="assets/tiles/tile_grc.webp"></div>
   </div>
 </div>
 </body></html>
