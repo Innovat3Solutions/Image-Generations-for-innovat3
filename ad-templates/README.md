@@ -153,3 +153,11 @@ Bottom: GRC Lending ($1,000 closing credit, full-bleed home photo), In Handsome 
 Best Vision (both) and In Handsome Barbell have no logo files on the site - their lockups
 are crisp typographic placeholders built to be swapped for real logo files. Phones for
 those three are 555 placeholders; all other contact data comes from the site dataset.
+
+## In-mailbox scene (mockup_mailbox_in.html)
+
+Full-bleed 3:2 scene with the card sitting in the open mailbox: background photo, card
+render, then clipped foreground copies of the same photo (mailbox mouth band + open
+door polygons) layered back on top so the card tucks behind the rim with envelopes in
+front. No placement legend. Tune .cardwrap left/top/width/rotation and the two
+clip-path polygons to reposition.

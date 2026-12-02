@@ -1,0 +1,16 @@
+{
+  "model": "html composition (in-mailbox scene, no legend) + chromium screenshot",
+  "provider": "local render (playwright); layered occlusion composite: bg scene + card + clipped foreground mailbox mouth and door",
+  "prompt": "Rendered from ad-templates/mockup_mailbox_in.html (uses assets/card_full.png).",
+  "refs": [
+    "ad-templates/assets/card_full.png",
+    "ad-templates/assets/mkbg_mailbox.png"
+  ],
+  "params": {
+    "width": 3000,
+    "height": 2000
+  },
+  "cost_usd": 0,
+  "project": "zippilot",
+  "created": "2026-12-02T20:23:42Z"
+}
