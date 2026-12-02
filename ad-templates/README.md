@@ -167,3 +167,10 @@ clip-path polygons to reposition.
 Premium kitchen scene: the full card magneted flat on an integrated stainless fridge
 door (text-free generated scene), two CSS brand-color magnets, soft shadow, and a warm
 light-sweep overlay matching the scene's window light. Card fully visible, no occlusion.
+
+## Counter flat-lay scene (mockup_counter.html)
+
+Top-down marble-counter scene with the card at TRUE physical scale: the cappuccino
+saucer (~6in) anchors the card at 12in wide (~115px/in in this frame). Card fully
+visible, slight rotation, soft flat shadow; monstera leaf, coffee and house keys
+provide size reference and lifestyle warmth.
