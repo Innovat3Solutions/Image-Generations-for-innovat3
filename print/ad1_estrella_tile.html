@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>AD 1 — Estrella Medical Center — 3x4in print tile</title>
+<style>
+  @font-face { font-family:'Archivo'; font-weight:500; src:url('assets/archivo_500.ttf') format('truetype'); }
+  @font-face { font-family:'Archivo'; font-weight:600; src:url('assets/archivo_600.ttf') format('truetype'); }
+  @font-face { font-family:'Archivo'; font-weight:700; src:url('assets/archivo_700.ttf') format('truetype'); }
+  @font-face { font-family:'Archivo'; font-weight:800; src:url('assets/archivo_800.ttf') format('truetype'); }
+
+  :root{
+    --ivory:#FAF5EC;
+    --navy:#17386B;
+    --gold:#DD9A33;
+    --rose:#B35C4D;
+  }
+  *{ margin:0; padding:0; box-sizing:border-box; }
+  html,body{ width:900px; height:1200px; overflow:hidden; }
+  body{
+    font-family:'Archivo',sans-serif;
+    background:var(--ivory);
+    display:flex; flex-direction:column;
+  }
+
+  /* ---- top third: real clinic photo, edge-to-edge, warm ---- */
+  .photo{ position:relative; height:396px; flex:none; overflow:hidden; }
+  .photo img{
+    width:100%; height:100%; object-fit:cover; object-position:50% 38%;
+    filter:saturate(1.04) sepia(.10) brightness(1.03) contrast(1.01);
+  }
+  .photo .fade{
+    position:absolute; inset:0;
+    background:linear-gradient(180deg,
+      rgba(250,245,236,0) 0%,
+      rgba(250,245,236,0) 58%,
+      rgba(250,245,236,.55) 82%,
+      var(--ivory) 100%);
+  }
+
+  /* ---- middle: logo / kicker / hero / proof ---- */
+  .main{
+    flex:1; display:flex; flex-direction:column; align-items:center;
+    justify-content:space-between;
+    padding:10px 60px 26px;  /* 60px side safe area */
+    text-align:center;
+  }
+  .logo{ width:248px; display:block; }
+
+  .kicker{
+    font-size:17px; font-weight:700; letter-spacing:.34em;
+    color:var(--rose); text-indent:.34em; /* balance tracking on centered text */
+  }
+
+  .hero{ line-height:.92; color:var(--navy); white-space:nowrap; }
+  .hero .usd{ font-size:196px; font-weight:800; letter-spacing:-0.015em; }
+  .hero .per{ font-size:66px; font-weight:800; color:var(--gold); letter-spacing:.01em; }
+
+  .star-div{ width:26px; height:26px; }
+
+  .proof{ display:flex; flex-direction:column; gap:15px; align-items:center; }
+  .proof .row{ display:flex; align-items:center; gap:13px; }
+  .proof .row svg{ width:15px; height:15px; flex:none; }
+  .proof .row span{
+    font-size:25px; font-weight:600; color:var(--navy); letter-spacing:.01em;
+  }
+
+  /* ---- bottom: contact band, edge-to-edge ---- */
+  .band{
+    flex:none; height:148px; background:var(--rose);
+    display:flex; align-items:center; justify-content:center;
+    padding-bottom:18px; /* keeps text descenders >=60px from trim edge */
+  }
+  .band p{
+    color:#FFFDF8; font-size:28px; font-weight:700; letter-spacing:.03em;
+  }
+  .band .dot{ color:#E9C3A8; padding:0 6px; }
+</style>
+</head>
+<body>
+
+  <div class="photo">
+    <img src="../generations/estrella-medical/refs/location_kendall_13980.webp" alt="">
+    <div class="fade"></div>
+  </div>
+
+  <div class="main">
+    <img class="logo" src="../generations/refs/estrella_logo.png" alt="Estrella Medical Centers">
+
+    <div class="kicker">COMMUNITY HEALTH PLAN</div>
+
+    <div class="hero"><span class="usd">$59</span><span class="per">/MO</span></div>
+
+    <svg class="star-div" viewBox="0 0 100 100"><path fill="#DD9A33" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
+
+    <div class="proof">
+      <div class="row">
+        <svg viewBox="0 0 100 100"><path fill="#DD9A33" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
+        <span>Primary care access 24/7</span>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 100 100"><path fill="#DD9A33" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
+        <span>Specialists in under a week</span>
+      </div>
+      <div class="row">
+        <svg viewBox="0 0 100 100"><path fill="#DD9A33" d="M50 0 C54.5 29 71 45.5 100 50 C71 54.5 54.5 71 50 100 C45.5 71 29 54.5 0 50 C29 45.5 45.5 29 50 0 Z"/></svg>
+        <span>Multiple convenient locations</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="band">
+    <p>(305) 555-0159<span class="dot">&nbsp;·&nbsp;</span>estrellamedspa.com</p>
+  </div>
+
+</body>
+</html>
